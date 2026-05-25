@@ -1,0 +1,28 @@
+# Data directories
+augmented_waldo/
+processed_waldo/
+
+# Experiment results
+result/yolo_sahi_exp1/
+result/yolo_sahi_exp1-1/
+result/yolo_sahi_exp1-2/
+result/yolo_sahi_exp1-3/
+
+# Logs & notes
+error_log.txt
+train_goal.md
+train_log.txt
+test_tta.py
+
+# YOLO26 weights
+yolo26*.pt
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Virtual environments
+venv/
+.env/
